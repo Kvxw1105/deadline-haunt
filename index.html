@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deadline Haunt 🎃</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card" id="app">
+  <div class="ghost" id="ghost" aria-hidden="true">👻</div>
+  <h1>Deadline Haunt</h1>
+  <p class="tagline">Set a deadline. Split it into three steps. Finish before the ghost gets you.</p>
+
+  <section id="setup">
+    <label for="taskName">Your task</label>
+    <input id="taskName" type="text" placeholder="e.g. Ship the Kiroween demo" maxlength="80">
+    <label for="deadline">Deadline</label>
+    <input id="deadline" type="datetime-local">
+    <p class="error" id="setupError" hidden></p>
+    <button id="startBtn" type="button">Set deadline 🎃</button>
+  </section>
+
+  <section id="tracker" hidden>
+    <h2 id="taskTitle"></h2>
+    <div class="countdown" id="countdown" aria-live="polite">--d --h --m --s</div>
+    <p class="status" id="statusLine"></p>
+    <ol class="steps" id="steps"></ol>
+    <button id="resetBtn" type="button" class="secondary">Start over</button>
+  </section>
+
+  <div class="banner" id="banner" hidden></div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
