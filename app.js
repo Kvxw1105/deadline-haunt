@@ -34,6 +34,9 @@
       setupEl.hidden = false; trackerEl.hidden = true;
       document.body.classList.remove("haunted", "celebrated");
       bannerEl.hidden = true;
+      ghostEl.textContent = "👻";
+      nameEl.value = "";
+      deadlineEl.value = "";
       return;
     }
     setupEl.hidden = true; trackerEl.hidden = false;
